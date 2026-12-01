@@ -1,3 +1,27 @@
+# Tue, 01 Dec 2026 01:09:51 GMT
+
+## Added: 2
+
+- Naihtar/larvesta
+- KNQuoc/Bombirdier
+
+## Removed: 2
+
+- wrinkledeth/heatmor
+- Nayu-u/Kingambit
+
+## Changed: 9
+
+- gtktsc/venusaur → TienYoung/Venusaur
+- agas1/spearow → ksco92/spearow
+- jannis2301/primeape → Toloka/primeape
+- mozack/abra → abdeealfarizi/abra
+- xiphos-0123/cyndaquil → galenoferreira/cyndaquil
+- KuuhakuTeam/Gardevoir → SWBANERJEE12/Gardevoir
+- Souravshukla007/Darkrai → Spidey173/Darkrai
+- senny-nicolau/Patrat → golovataiasvetlanaanastasia-code/patrat
+- daichiyutani-jpg/iron-crown → Player149/iron-crown
+
 # Sun, 15 Nov 2026 01:05:46 GMT
 
 ## Added: 3
