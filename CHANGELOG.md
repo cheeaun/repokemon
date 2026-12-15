@@ -1,3 +1,31 @@
+# Tue, 15 Dec 2026 01:06:25 GMT
+
+## Added: 4
+
+- kalxd/vespiquen
+- mightydragonyt1-oss/Froakie
+- Applin-Carreiras/applin
+- kirguot-m/kingambit
+
+## Removed: 1
+
+- cloutsocks/komala
+
+## Changed: 12
+
+- ksco92/spearow → mayradevcs/Spearow
+- E7su/nidoran → Immernachtreich/nidoran
+- E7su/nidoran → Immernachtreich/nidoran
+- aleclearmind/ledian → uille9r/ledian
+- anirudh-hegde/Exploud → ArnabChatterjee20k/exploud
+- shodaj/latias → spinoff-0000/latias
+- smogon/Porygon-Z → sugar700/Porygon-Z
+- gamma-delta/regigigas → sharkkhq/regigigas
+- 52poke/timburr → danielrispler/timburr
+- SidneyRoberto9/cutiefly → jessyclement2026/cutiefly
+- enbaocao/pawmi → SidneyRoberto9/pawmi
+- Player149/iron-crown → gggg2456/iron-crown
+
 # Tue, 01 Dec 2026 01:09:51 GMT
 
 ## Added: 2

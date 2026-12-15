@@ -10,7 +10,7 @@
 			"owner_name": "alibaba",
 			"owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
 			"url": "https://github.com/alibaba/bulbasaur",
-			"desc": "💡 A pluggable, scalable process engine. You can use it to develop business-process, approval-process, retry-process and so on. Hope you enjoy it! 💖 可插拔��精简流程引擎，可快速实现流程、审批、业务失败重试等场景。",
+			"desc": "💡 A pluggable, scalable process engine. You can use it to develop business-process, approval-process, retry-process and so on. Hope you enjoy it! 💖 可插拔的���简流程引擎，可快速实现流程、审批、业务失败重试等场景。",
 			"lang": "Java",
 			"stars": 750,
 			"watches": 750,
@@ -364,13 +364,13 @@
 		"name": "Spearow",
 		"slug": "spearow",
 		"repo": {
-			"id": 1475687303,
-			"name": "spearow",
-			"full_name": "ksco92/spearow",
-			"owner_name": "ksco92",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/30414016?v=4",
-			"url": "https://github.com/ksco92/spearow",
-			"desc": "One command that runs ESLint, TypeScript type-checking, and Jest with a single shared configuration.",
+			"id": 1486168810,
+			"name": "Spearow",
+			"full_name": "mayradevcs/Spearow",
+			"owner_name": "mayradevcs",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/143430528?v=4",
+			"url": "https://github.com/mayradevcs/Spearow",
+			"desc": "Site para gerenciar seu log de jogos",
 			"lang": "TypeScript",
 			"stars": 0,
 			"watches": 0,
@@ -426,8 +426,8 @@
 			"url": "https://github.com/mr-karan/arbok",
 			"desc": "Secure HTTP tunnels to localhost using WireGuard - Share your local dev server instantly",
 			"lang": "Go",
-			"stars": 120,
-			"watches": 120,
+			"stars": 119,
+			"watches": 119,
 			"forks": 8
 		}
 	},
@@ -444,9 +444,9 @@
 			"url": "https://github.com/zhuifengshaonianhanlu/pikachu",
 			"desc": "一个好玩的Web安全-漏洞测试平台",
 			"lang": "PHP",
-			"stars": 4620,
-			"watches": 4620,
-			"forks": 797
+			"stars": 4633,
+			"watches": 4633,
+			"forks": 795
 		}
 	},
 	{
@@ -462,8 +462,8 @@
 			"url": "https://github.com/XiaoTaoWang/Raichu",
 			"desc": "A cross-platform method for chromatin contact normalization",
 			"lang": "Python",
-			"stars": 19,
-			"watches": 19,
+			"stars": 20,
+			"watches": 20,
 			"forks": 2
 		}
 	},
@@ -508,17 +508,17 @@
 		"name": "Nidoran♀",
 		"slug": "nidoran-female",
 		"repo": {
-			"id": 73712609,
+			"id": 1474298178,
 			"name": "nidoran",
-			"full_name": "E7su/nidoran",
-			"owner_name": "E7su",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/17053647?v=4",
-			"url": "https://github.com/E7su/nidoran",
-			"desc": "test Elm",
-			"lang": "HTML",
-			"stars": 1,
-			"watches": 1,
-			"forks": 0
+			"full_name": "Immernachtreich/nidoran",
+			"owner_name": "Immernachtreich",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/114252012?v=4",
+			"url": "https://github.com/Immernachtreich/nidoran",
+			"desc": "DB viewer",
+			"lang": "Rust",
+			"stars": 5,
+			"watches": 5,
+			"forks": 1
 		}
 	},
 	{
@@ -549,17 +549,17 @@
 		"name": "Nidoran♂",
 		"slug": "nidoran-male",
 		"repo": {
-			"id": 73712609,
+			"id": 1474298178,
 			"name": "nidoran",
-			"full_name": "E7su/nidoran",
-			"owner_name": "E7su",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/17053647?v=4",
-			"url": "https://github.com/E7su/nidoran",
-			"desc": "test Elm",
-			"lang": "HTML",
-			"stars": 1,
-			"watches": 1,
-			"forks": 0
+			"full_name": "Immernachtreich/nidoran",
+			"owner_name": "Immernachtreich",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/114252012?v=4",
+			"url": "https://github.com/Immernachtreich/nidoran",
+			"desc": "DB viewer",
+			"lang": "Rust",
+			"stars": 5,
+			"watches": 5,
+			"forks": 1
 		}
 	},
 	{
@@ -760,9 +760,9 @@
 			"url": "https://github.com/MateriiApps/Gloom",
 			"desc": "GitHub reimagined with Material You",
 			"lang": "Kotlin",
-			"stars": 792,
-			"watches": 792,
-			"forks": 38
+			"stars": 791,
+			"watches": 791,
+			"forks": 37
 		}
 	},
 	{
@@ -927,8 +927,8 @@
 			"url": "https://github.com/SKeyerror/Psyduck",
 			"desc": "Record CS knowlegement with XMind, version 2.0. 使用 XMind 记录 Linux 操作系统，网络，C++，Golang 以及数据库的一些设计",
 			"lang": "Go",
-			"stars": 4396,
-			"watches": 4396,
+			"stars": 4391,
+			"watches": 4391,
 			"forks": 507
 		}
 	},
@@ -1076,9 +1076,9 @@
 			"url": "https://github.com/abdeealfarizi/abra",
 			"desc": "Official ABRA Website",
 			"lang": "Rust",
-			"stars": 93,
-			"watches": 93,
-			"forks": 13
+			"stars": 103,
+			"watches": 103,
+			"forks": 15
 		}
 	},
 	{
@@ -1310,9 +1310,9 @@
 			"url": "https://github.com/golemcloud/golem",
 			"desc": "Golem is a secure, reliable runtime for agents, tools, and artifacts, powered by lightweight durable WASM VMs, with permissions agents can't bypass.",
 			"lang": "Rust",
-			"stars": 1517,
-			"watches": 1517,
-			"forks": 213
+			"stars": 1528,
+			"watches": 1528,
+			"forks": 214
 		}
 	},
 	{
@@ -1652,8 +1652,8 @@
 			"url": "https://github.com/StevenBaby/onix",
 			"desc": "Onix - 操作系统实现",
 			"lang": "C",
-			"stars": 868,
-			"watches": 868,
+			"stars": 871,
+			"watches": 871,
 			"forks": 168
 		}
 	},
@@ -1688,8 +1688,8 @@
 			"url": "https://github.com/kmaork/hypno",
 			"desc": "Inject python code into a running python process",
 			"lang": "Python",
-			"stars": 110,
-			"watches": 110,
+			"stars": 111,
+			"watches": 111,
 			"forks": 10
 		}
 	},
@@ -2120,8 +2120,8 @@
 			"url": "https://github.com/megagonlabs/starmie",
 			"desc": "Resources for PVLDB 2023 submission",
 			"lang": "Python",
-			"stars": 29,
-			"watches": 29,
+			"stars": 30,
+			"watches": 30,
 			"forks": 12
 		}
 	},
@@ -2190,7 +2190,7 @@
 			"owner_name": "nna774",
 			"owner_avatar": "https://avatars.githubusercontent.com/u/691828?v=4",
 			"url": "https://github.com/nna774/Electabuzz",
-			"desc": "商用��力の周波数と系統時刻偏差を常時測る装置。GNSS 1PPS を同一 ADC でサンプリングしてクロック誤差を相殺する",
+			"desc": "商用電力の周波数と系統時刻偏差を常時測る装置。GNSS 1PPS を同一 ADC でサンプリングしてクロック誤差を相殺する",
 			"lang": "Python",
 			"stars": 0,
 			"watches": 0,
@@ -2264,8 +2264,8 @@
 			"url": "https://github.com/cohere-ai/magikarp",
 			"desc": "Code for the paper \"Fishing for Magikarp\"",
 			"lang": "Python",
-			"stars": 191,
-			"watches": 191,
+			"stars": 193,
+			"watches": 193,
 			"forks": 20
 		}
 	},
@@ -2318,9 +2318,9 @@
 			"url": "https://github.com/sabrogden/Ditto",
 			"desc": "Ditto is an extension to the Windows Clipboard. You copy something to the Clipboard and Ditto takes what you copied and stores it in a database to retrieve at a later time.",
 			"lang": "C",
-			"stars": 7551,
-			"watches": 7551,
-			"forks": 500
+			"stars": 7656,
+			"watches": 7656,
+			"forks": 512
 		}
 	},
 	{
@@ -2372,8 +2372,8 @@
 			"url": "https://github.com/fluffgfx/jolteon",
 			"desc": "💡 Babel + Electron + React + Browserify + SASS application stack. Electron Made Easy ™️",
 			"lang": "JavaScript",
-			"stars": 933,
-			"watches": 933,
+			"stars": 932,
+			"watches": 932,
 			"forks": 24
 		}
 	},
@@ -2554,7 +2554,7 @@
 			"lang": "SWIG",
 			"stars": 60,
 			"watches": 60,
-			"forks": 49
+			"forks": 48
 		}
 	},
 	{
@@ -2883,14 +2883,14 @@
 		"name": "Ledian",
 		"slug": "ledian",
 		"repo": {
-			"id": 891177770,
+			"id": 1469608335,
 			"name": "ledian",
-			"full_name": "aleclearmind/ledian",
-			"owner_name": "aleclearmind",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/2545644?v=4",
-			"url": "https://github.com/aleclearmind/ledian",
-			"desc": "ledian: a color-coded terminal made out of LEDs",
-			"lang": "C",
+			"full_name": "uille9r/ledian",
+			"owner_name": "uille9r",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/352241312?v=4",
+			"url": "https://github.com/uille9r/ledian",
+			"desc": "抓取平台热点",
+			"lang": "Python",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
@@ -3106,10 +3106,10 @@
 			"owner_avatar": "https://avatars.githubusercontent.com/u/112543708?v=4",
 			"url": "https://github.com/ethpandaops/xatu",
 			"desc": "Ethereum network monitoring with collection clients and a centralized server for data pipelining.",
-			"lang": "Go",
+			"lang": "Rust",
 			"stars": 101,
 			"watches": 101,
-			"forks": 33
+			"forks": 34
 		}
 	},
 	{
@@ -3733,8 +3733,8 @@
 			"url": "https://github.com/noppefoxwolf/Swinub",
 			"desc": "A mastodon api library written in swift.",
 			"lang": "Swift",
-			"stars": 7,
-			"watches": 7,
+			"stars": 6,
+			"watches": 6,
 			"forks": 0
 		}
 	},
@@ -3828,9 +3828,9 @@
 			"url": "https://github.com/mantinedev/mantine",
 			"desc": "A fully featured React components library",
 			"lang": "TypeScript",
-			"stars": 32041,
-			"watches": 32041,
-			"forks": 2451
+			"stars": 32115,
+			"watches": 32115,
+			"forks": 2480
 		}
 	},
 	{
@@ -3892,9 +3892,9 @@
 			"url": "https://github.com/cheeaun/phanpy",
 			"desc": "A minimalistic opinionated Mastodon web client",
 			"lang": "JavaScript",
-			"stars": 1522,
-			"watches": 1522,
-			"forks": 188
+			"stars": 1528,
+			"watches": 1528,
+			"forks": 193
 		}
 	},
 	{
@@ -4175,7 +4175,7 @@
 			"owner_name": "lugia-ysstech",
 			"owner_avatar": "https://avatars.githubusercontent.com/u/53849006?v=4",
 			"url": "https://github.com/lugia-ysstech/lugia",
-			"desc": "Lugia产品包括一套标准的前端组件库、一套统一的模型管理框架、一套完整的工程构建工具链，以及一套高效并且开箱即用的前端可视化开发工具。",
+			"desc": "Lugia产品包括一套标准的前端组件库、一套统一的模型管理框架、一套完整��工程构建工具链，以及一套高效并且开箱即用的前端可视化开发工具。",
 			"lang": "JavaScript",
 			"stars": 450,
 			"watches": 450,
@@ -4753,7 +4753,7 @@
 			"lang": "Rust",
 			"stars": 6,
 			"watches": 6,
-			"forks": 4
+			"forks": 5
 		}
 	},
 	{
@@ -4815,14 +4815,14 @@
 		"name": "Exploud",
 		"slug": "exploud",
 		"repo": {
-			"id": 666738307,
-			"name": "Exploud",
-			"full_name": "anirudh-hegde/Exploud",
-			"owner_name": "anirudh-hegde",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/105560839?v=4",
-			"url": "https://github.com/anirudh-hegde/Exploud",
-			"desc": "Web app : 🤖️ Personal Voice Assistant",
-			"lang": "Python",
+			"id": 1448229771,
+			"name": "exploud",
+			"full_name": "ArnabChatterjee20k/exploud",
+			"owner_name": "ArnabChatterjee20k",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/83803257?v=4",
+			"url": "https://github.com/ArnabChatterjee20k/exploud",
+			"desc": "Android app for push pings from CI and agents, built on Appwrite Push",
+			"lang": "TypeScript",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
@@ -5364,8 +5364,8 @@
 			"url": "https://github.com/cheeaun/swablu",
 			"desc": "Experimental opinionated web client for Bluesky",
 			"lang": "JavaScript",
-			"stars": 38,
-			"watches": 38,
+			"stars": 39,
+			"watches": 39,
 			"forks": 0
 		}
 	},
@@ -5930,8 +5930,8 @@
 			"url": "https://github.com/abhiksark/metagross",
 			"desc": "eBPF GPU-call tracing for Python programs: attributes CUDA driver-API calls to the project function that caused them",
 			"lang": "Python",
-			"stars": 1,
-			"watches": 1,
+			"stars": 2,
+			"watches": 2,
 			"forks": 0
 		}
 	},
@@ -5981,14 +5981,14 @@
 		"name": "Latias",
 		"slug": "latias",
 		"repo": {
-			"id": 1324616900,
+			"id": 1495843444,
 			"name": "latias",
-			"full_name": "shodaj/latias",
-			"owner_name": "shodaj",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/144643530?v=4",
-			"url": "https://github.com/shodaj/latias",
-			"desc": "agile class yippee wahoo",
-			"lang": "Python",
+			"full_name": "spinoff-0000/latias",
+			"owner_name": "spinoff-0000",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/291203958?v=4",
+			"url": "https://github.com/spinoff-0000/latias",
+			"desc": "ai educating service",
+			"lang": "TypeScript",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
@@ -6412,9 +6412,9 @@
 			"url": "https://github.com/terrylinooo/shieldon",
 			"desc": "Web Application Firewall (WAF) for PHP.",
 			"lang": "PHP",
-			"stars": 868,
-			"watches": 868,
-			"forks": 103
+			"stars": 867,
+			"watches": 867,
+			"forks": 102
 		}
 	},
 	{
@@ -6458,7 +6458,20 @@
 	{
 		"id": "416",
 		"name": "Vespiquen",
-		"slug": "vespiquen"
+		"slug": "vespiquen",
+		"repo": {
+			"id": 1483512183,
+			"name": "vespiquen",
+			"full_name": "kalxd/vespiquen",
+			"owner_name": "kalxd",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/1453195?v=4",
+			"url": "https://github.com/kalxd/vespiquen",
+			"desc": "写脚本的",
+			"lang": "Haskell",
+			"stars": 0,
+			"watches": 0,
+			"forks": 0
+		}
 	},
 	{
 		"id": "417",
@@ -6756,7 +6769,7 @@
 			"owner_avatar": "https://avatars.githubusercontent.com/u/1453195?v=4",
 			"url": "https://github.com/kalxd/happiny",
 			"desc": "中国传统颜色拾取器",
-			"lang": "C++",
+			"lang": "Rust",
 			"stars": 20,
 			"watches": 20,
 			"forks": 1
@@ -6864,7 +6877,7 @@
 			"lang": "Vim Script",
 			"stars": 835,
 			"watches": 835,
-			"forks": 74
+			"forks": 73
 		}
 	},
 	{
@@ -7051,9 +7064,9 @@
 			"url": "https://github.com/mehmetkose/tangrowth",
 			"desc": "Python3.5 async crawler example with aiohttp and asyncio",
 			"lang": "Python",
-			"stars": 146,
-			"watches": 146,
-			"forks": 15
+			"stars": 147,
+			"watches": 147,
+			"forks": 16
 		}
 	},
 	{
@@ -7153,17 +7166,17 @@
 		"name": "Porygon-Z",
 		"slug": "porygon-z",
 		"repo": {
-			"id": 212457015,
+			"id": 9703146,
 			"name": "Porygon-Z",
-			"full_name": "smogon/Porygon-Z",
-			"owner_name": "smogon",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/5144145?v=4",
-			"url": "https://github.com/smogon/Porygon-Z",
-			"desc": "The Bot for the Official Smogon Discord (WIP)",
-			"lang": "TypeScript",
-			"stars": 13,
-			"watches": 13,
-			"forks": 6
+			"full_name": "sugar700/Porygon-Z",
+			"owner_name": "sugar700",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/1297598?v=4",
+			"url": "https://github.com/sugar700/Porygon-Z",
+			"desc": "Simple to use IRC bot",
+			"lang": "CoffeeScript",
+			"stars": 3,
+			"watches": 3,
+			"forks": 0
 		}
 	},
 	{
@@ -7230,8 +7243,8 @@
 			"url": "https://github.com/zeus-12/uxie",
 			"desc": "pdf reader app with note taking, annotations, collaboration, ai features (chat, flashcards generation w. ai-feedbacks), tts and ocr.",
 			"lang": "TypeScript",
-			"stars": 197,
-			"watches": 197,
+			"stars": 196,
+			"watches": 196,
 			"forks": 27
 		}
 	},
@@ -7330,17 +7343,17 @@
 		"name": "Regigigas",
 		"slug": "regigigas",
 		"repo": {
-			"id": 516943985,
+			"id": 1482917505,
 			"name": "regigigas",
-			"full_name": "gamma-delta/regigigas",
-			"owner_name": "gamma-delta",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/29877714?v=4",
-			"url": "https://github.com/gamma-delta/regigigas",
-			"desc": "Registration system for game objects",
-			"lang": "Rust",
+			"full_name": "sharkkhq/regigigas",
+			"owner_name": "sharkkhq",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/360804309?v=4",
+			"url": "https://github.com/sharkkhq/regigigas",
+			"desc": "Full Blender-class 3D creation runtime, agent-first and minimal, written 100% in Kyogre assembly",
+			"lang": "Assembly",
 			"stars": 0,
 			"watches": 0,
-			"forks": 1
+			"forks": 0
 		}
 	},
 	{
@@ -7582,8 +7595,8 @@
 			"url": "https://github.com/ming-kang/Oshawott",
 			"desc": "A Pi Durable agent as a Chromium and Firefox browser extension",
 			"lang": "TypeScript",
-			"stars": 2,
-			"watches": 2,
+			"stars": 3,
+			"watches": 3,
 			"forks": 0
 		}
 	},
@@ -7875,8 +7888,8 @@
 			"url": "https://github.com/midas-research/audino",
 			"desc": "Open source audio annotation tool for humans",
 			"lang": "TypeScript",
-			"stars": 1148,
-			"watches": 1148,
+			"stars": 1150,
+			"watches": 1150,
 			"forks": 140
 		}
 	},
@@ -7885,14 +7898,14 @@
 		"name": "Timburr",
 		"slug": "timburr",
 		"repo": {
-			"id": 228437113,
+			"id": 1432304442,
 			"name": "timburr",
-			"full_name": "52poke/timburr",
-			"owner_name": "52poke",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/183939143?v=4",
-			"url": "https://github.com/52poke/timburr",
-			"desc": "A MediaWiki event handler for 52Poké Wiki.",
-			"lang": "Go",
+			"full_name": "danielrispler/timburr",
+			"owner_name": "danielrispler",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/71275114?v=4",
+			"url": "https://github.com/danielrispler/timburr",
+			"desc": "Personal offline-first Android workout log (Capacitor + Supabase)",
+			"lang": "Dart",
 			"stars": 1,
 			"watches": 1,
 			"forks": 0
@@ -8636,8 +8649,8 @@
 			"url": "https://github.com/nashaudio/klang",
 			"desc": "A modern C++ dialect for audio processing.",
 			"lang": "C++",
-			"stars": 126,
-			"watches": 126,
+			"stars": 127,
+			"watches": 127,
 			"forks": 6
 		}
 	},
@@ -9348,7 +9361,20 @@
 	{
 		"id": "656",
 		"name": "Froakie",
-		"slug": "froakie"
+		"slug": "froakie",
+		"repo": {
+			"id": 1480598436,
+			"name": "Froakie",
+			"full_name": "mightydragonyt1-oss/Froakie",
+			"owner_name": "mightydragonyt1-oss",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/363933823?v=4",
+			"url": "https://github.com/mightydragonyt1-oss/Froakie",
+			"desc": "pokemon tamagotchi",
+			"lang": "HTML",
+			"stars": 0,
+			"watches": 0,
+			"forks": 0
+		}
 	},
 	{
 		"id": "657",
@@ -9716,8 +9742,8 @@
 			"url": "https://github.com/PretendoNetwork/Inkay",
 			"desc": "Wii U Pretendo Network patches (Aroma)",
 			"lang": "C++",
-			"stars": 236,
-			"watches": 236,
+			"stars": 239,
+			"watches": 239,
 			"forks": 69
 		}
 	},
@@ -9885,8 +9911,8 @@
 			"url": "https://github.com/Noce99/AuRoRus",
 			"desc": "An AUtonomous ROboracer RUSt Project",
 			"lang": "Rust",
-			"stars": 10,
-			"watches": 10,
+			"stars": 11,
+			"watches": 11,
 			"forks": 0
 		}
 	},
@@ -10430,14 +10456,14 @@
 		"name": "Cutiefly",
 		"slug": "cutiefly",
 		"repo": {
-			"id": 924393286,
+			"id": 1479893775,
 			"name": "cutiefly",
-			"full_name": "SidneyRoberto9/cutiefly",
-			"owner_name": "SidneyRoberto9",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/55926500?v=4",
-			"url": "https://github.com/SidneyRoberto9/cutiefly",
-			"desc": "API-first URL shortener with private links and 7-day auto-cleanup, built with Next.js 15, Prisma and serverless Postgres.",
-			"lang": "TypeScript",
+			"full_name": "jessyclement2026/cutiefly",
+			"owner_name": "jessyclement2026",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/294979234?v=4",
+			"url": "https://github.com/jessyclement2026/cutiefly",
+			"desc": "My personal website and developer portfolio showcasing my projects, code, and experiments.",
+			"lang": "HTML",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
@@ -10775,20 +10801,7 @@
 	{
 		"id": "775",
 		"name": "Komala",
-		"slug": "komala",
-		"repo": {
-			"id": 218632918,
-			"name": "komala",
-			"full_name": "cloutsocks/komala",
-			"owner_name": "cloutsocks",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/4283738?v=4",
-			"url": "https://github.com/cloutsocks/komala",
-			"desc": "Pokémon for Discord",
-			"lang": "Python",
-			"stars": 0,
-			"watches": 0,
-			"forks": 0
-		}
+		"slug": "komala"
 	},
 	{
 		"id": "776",
@@ -11503,7 +11516,20 @@
 	{
 		"id": "840",
 		"name": "Applin",
-		"slug": "applin"
+		"slug": "applin",
+		"repo": {
+			"id": 1410479445,
+			"name": "applin",
+			"full_name": "Applin-Carreiras/applin",
+			"owner_name": "Applin-Carreiras",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/363588518?v=4",
+			"url": "https://github.com/Applin-Carreiras/applin",
+			"desc": "Portal editorial Applin Carreiras (applin.com.br) — Next.js 16, React 19, Tailwind v4 e SEO semântico",
+			"lang": "TypeScript",
+			"stars": 1,
+			"watches": 1,
+			"forks": 0
+		}
 	},
 	{
 		"id": "841",
@@ -11727,8 +11753,8 @@
 			"url": "https://github.com/jtebbe/Obstagoon",
 			"desc": "Pokeemerald-Expansion Documentation, Showdown Export, and Trainer Editor 3-In-1",
 			"lang": "Python",
-			"stars": 6,
-			"watches": 6,
+			"stars": 7,
+			"watches": 7,
 			"forks": 5
 		}
 	},
@@ -12274,14 +12300,14 @@
 		"name": "Pawmi",
 		"slug": "pawmi",
 		"repo": {
-			"id": 894835332,
+			"id": 1480095376,
 			"name": "pawmi",
-			"full_name": "enbaocao/pawmi",
-			"owner_name": "enbaocao",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/76830319?v=4",
-			"url": "https://github.com/enbaocao/pawmi",
-			"desc": "minimalistic browser for a focused workflow. everything you need to move across the internet for research, nothing you don't.",
-			"lang": "JavaScript",
+			"full_name": "SidneyRoberto9/pawmi",
+			"owner_name": "SidneyRoberto9",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/55926500?v=4",
+			"url": "https://github.com/SidneyRoberto9/pawmi",
+			"desc": "Pawmi: battery of wireless mice, keyboards, headsets and speakers in one GNOME top-bar icon, with a popover per device (UPower + Rapoo/AULA 2.4 GHz receivers). Install: git clone && ./install.sh",
+			"lang": "TypeScript",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
@@ -12415,8 +12441,8 @@
 			"url": "https://github.com/prof-miles0/nacli",
 			"desc": "A manager for the whole UnownHash stack: Dragonite, RotomNG, Golbat and Zapdos.",
 			"lang": "TypeScript",
-			"stars": 2,
-			"watches": 2,
+			"stars": 3,
+			"watches": 3,
 			"forks": 1
 		}
 	},
@@ -12751,7 +12777,20 @@
 	{
 		"id": "983",
 		"name": "Kingambit",
-		"slug": "kingambit"
+		"slug": "kingambit",
+		"repo": {
+			"id": 1481526731,
+			"name": "kingambit",
+			"full_name": "kirguot-m/kingambit",
+			"owner_name": "kirguot-m",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/364215700?v=4",
+			"url": "https://github.com/kirguot-m/kingambit",
+			"desc": "Un juego de ajedrez inspirado en el universo pokemon",
+			"lang": "HTML",
+			"stars": 0,
+			"watches": 0,
+			"forks": 0
+		}
 	},
 	{
 		"id": "984",
@@ -13057,14 +13096,14 @@
 		"name": "Iron Crown",
 		"slug": "iron-crown",
 		"repo": {
-			"id": 1379898928,
+			"id": 1463677726,
 			"name": "iron-crown",
-			"full_name": "Player149/iron-crown",
-			"owner_name": "Player149",
-			"owner_avatar": "https://avatars.githubusercontent.com/u/162107889?v=4",
-			"url": "https://github.com/Player149/iron-crown",
-			"desc": "Iron Crown — Godot arena game with automated project GitHub Pages deployment",
-			"lang": "GDScript",
+			"full_name": "gggg2456/iron-crown",
+			"owner_name": "gggg2456",
+			"owner_avatar": "https://avatars.githubusercontent.com/u/315181170?v=4",
+			"url": "https://github.com/gggg2456/iron-crown",
+			"desc": "��与王冠 · Iron & Crown —— 中世纪红色警戒风格即时战略（Canvas 2D + Electron）",
+			"lang": "JavaScript",
 			"stars": 0,
 			"watches": 0,
 			"forks": 0
